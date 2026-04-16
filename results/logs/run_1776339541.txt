@@ -1,0 +1,46 @@
+[SEND] seq=0 window=1
+[ACK ] seq=0
+[AIMD UP] window=2
+[SEND] seq=1 window=2
+[SEND] seq=2 window=2
+[ACK ] seq=1
+[AIMD UP] window=3
+[SEND] seq=3 window=3
+[SEND] seq=4 window=3
+[ACK ] seq=4
+[AIMD UP] window=4
+[SEND] seq=5 window=4
+[SEND] seq=6 window=4
+[SEND] seq=7 window=4
+[SEND] seq=8 window=4
+[ACK ] seq=5
+[AIMD UP] window=5
+[SEND] seq=9 window=5
+[SEND] seq=10 window=5
+[ACK ] seq=6
+[AIMD UP] window=6
+[SEND] seq=11 window=6
+[SEND] seq=12 window=6
+[ACK ] seq=7
+[AIMD UP] window=7
+[SEND] seq=13 window=7
+[ACK ] seq=8
+[AIMD UP] window=8
+[ACK ] seq=9
+[AIMD UP] window=9
+[ACK ] seq=11
+[AIMD UP] window=10
+[ACK ] seq=12
+[AIMD UP] window=11
+[TIMEOUT] seq=13 → retransmitting
+[AIMD DOWN] window=5
+[ACK ] seq=13
+[AIMD UP] window=6
+
+===== PERFORMANCE METRICS =====
+Throughput (bytes/sec): 131.57
+Goodput (bytes/sec): 102.71
+Packet Loss (%): 6.67
+Retransmissions: 1
+Average RTT (ms): 492.64
+Efficiency (%): 78.07
